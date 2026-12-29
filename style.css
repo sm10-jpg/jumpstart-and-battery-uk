@@ -1,0 +1,15 @@
+:root{--bg:#fff;--ink:#14202b;--accent:#00703c;--on:#fff;--head:"Trebuchet MS",Verdana,sans-serif;--body:Verdana,sans-serif}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font:17px/1.6 var(--body);background:var(--bg);color:var(--ink);padding-bottom:80px}
+a{color:inherit}header,section,footer{padding:32px max(20px,calc((100% - 1040px)/2))}
+header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-block:18px}
+h1,h2,h3{font-family:var(--head);line-height:1.08}h1{font-size:clamp(2.4rem,7vw,4.6rem);margin-bottom:16px}h2{font-size:2rem;margin-bottom:18px}
+.btn,button{font:700 1rem var(--body);padding:14px 20px;border:2px solid var(--ink);background:var(--accent);color:var(--on);cursor:pointer;text-decoration:none;display:inline-block}
+input,select{font:inherit;padding:13px;width:100%;border:2px solid #777;background:#fff;color:#111}
+form{display:grid;gap:12px}:focus-visible{outline:3px solid #e0007a;outline-offset:2px}
+.call{position:fixed;bottom:0;left:0;right:0;text-align:center}
+details{border-bottom:1px solid;padding:14px 0}summary{cursor:pointer;font-weight:700}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+header{background:#005ea5;color:#fff;border-bottom:6px solid #14202b}.split{display:grid;gap:32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));background:#eaf2f8}
+.card{background:#fff;padding:24px;border:4px solid #005ea5;border-radius:14px}.pick{display:grid;gap:8px;margin:10px 0}.pick button{background:#fff;color:var(--ink);text-align:left}.pick button[aria-pressed=true]{background:#ffdd00}
+.band{background:#005ea5;color:#fff}.btn,button{border-radius:8px}footer{background:#14202b;color:#fff}
